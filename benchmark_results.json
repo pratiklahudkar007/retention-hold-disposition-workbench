@@ -1,0 +1,79 @@
+{
+  "baseline": {
+    "as_of": "2026-12-27",
+    "population": 720,
+    "preserved": 388,
+    "eligible": 332,
+    "active_direct_holds": 53,
+    "missing_owner": 31,
+    "unknown_retention": 61,
+    "requirement_paths": 140,
+    "candidate_backup_copies": 125,
+    "reasons": {
+      "ACTIVE_HOLD": 53,
+      "UNKNOWN_RETENTION": 61,
+      "RETENTION_NOT_ELAPSED": 179,
+      "OWNER_MISSING": 31,
+      "REQUIRED_BY_PRESERVED_RECORD": 140
+    },
+    "comparison": {
+      "date_only": {
+        "candidates": 480,
+        "policy_conflicts": 148,
+        "conflicting_mb": 36184,
+        "logical_mb": 118922
+      },
+      "date_and_direct_hold": {
+        "candidates": 442,
+        "policy_conflicts": 110,
+        "conflicting_mb": 27689,
+        "logical_mb": 110427
+      },
+      "full_policy": {
+        "candidates": 332,
+        "policy_conflicts": 0,
+        "conflicting_mb": 0,
+        "logical_mb": 82738
+      }
+    }
+  },
+  "later": {
+    "as_of": "2027-06-25",
+    "population": 720,
+    "preserved": 321,
+    "eligible": 399,
+    "active_direct_holds": 53,
+    "missing_owner": 31,
+    "unknown_retention": 61,
+    "requirement_paths": 112,
+    "candidate_backup_copies": 149,
+    "reasons": {
+      "ACTIVE_HOLD": 53,
+      "UNKNOWN_RETENTION": 61,
+      "RETENTION_NOT_ELAPSED": 113,
+      "OWNER_MISSING": 31,
+      "REQUIRED_BY_PRESERVED_RECORD": 112
+    },
+    "comparison": {
+      "date_only": {
+        "candidates": 546,
+        "policy_conflicts": 147,
+        "conflicting_mb": 35101,
+        "logical_mb": 135783
+      },
+      "date_and_direct_hold": {
+        "candidates": 504,
+        "policy_conflicts": 105,
+        "conflicting_mb": 25342,
+        "logical_mb": 126024
+      },
+      "full_policy": {
+        "candidates": 399,
+        "policy_conflicts": 0,
+        "conflicting_mb": 0,
+        "logical_mb": 100682
+      }
+    }
+  },
+  "fixture_seed": 2718
+}
